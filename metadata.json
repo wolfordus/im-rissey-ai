@@ -1,0 +1,6 @@
+{
+  "name": "Rissey IA",
+  "description": "Free all-in-one AI video, UGC avatar, voiceover, carousel, and social media scheduling studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
